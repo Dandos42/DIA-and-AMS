@@ -1,0 +1,13 @@
+#spuštění docker kontejnerů
+docker compose -f docker-compose.acapy.yml up -d
+
+#Vypis tabulky, že jsou Up + info
+docker ps
+
+#spuštění test scriptu
+cd client, python3 demo_flow.py
+
+#Zastavte a vymažte kontejnery včetně dat (-v znamená volumes):
+docker compose -f docker-compose.acapy.yml down -v
+
+
